@@ -11,6 +11,11 @@ backend engineering &nbsp;·&nbsp; full stack development &nbsp;·&nbsp; cloud e
 - **[IDProperty](https://github.com/azharpratama/idproperty)** — Real-world asset (RWA) tokenization platform on Mantle Network with KYC/AML compliance and fractional ERC-20 security tokens.
 - **[AdventureWorks Data Lakehouse](https://github.com/azharpratama/data-lakehouse-etl)** — Automated ETL pipeline transforming relational OLTP data into a dimensional Star Schema Data Warehouse using Python and SQLAlchemy.
 
+### Open Source
+- **[orval-labs/orval#4744](https://github.com/orval-labs/orval/pull/4744)** — Replaced `O(n²)` enum member deduplication in `orval` core with a `Set`-based `O(n)` lookup while preserving strict-equality edge cases (`NaN`, `-0`/`0`), with unit tests.
+- **[stablyai/orca#65824](https://github.com/stablyai/orca/pull/65824)** — Fixed Unicode NFC/NFD matching in Tasks page search filters across GitHub, Jira, and Linear issue pickers.
+- **[stablyai/orca#65778](https://github.com/stablyai/orca/pull/65778)** — Updated CSV column-move remapping to clear split multi-column selections instead of stretching across unselected columns, with unit tests.
+
 ### Tech Stack
 - **Languages:** `TypeScript` `Python` `Go` `Solidity` `SQL` `C++`
 - **Full Stack & Backend:** `Next.js` `Node.js` `Express` `REST APIs`
