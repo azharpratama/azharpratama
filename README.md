@@ -12,6 +12,7 @@ backend engineering &nbsp;·&nbsp; full stack development &nbsp;·&nbsp; cloud e
 - **[AdventureWorks Data Lakehouse](https://github.com/azharpratama/data-lakehouse-etl)** — Automated ETL pipeline transforming relational OLTP data into a dimensional Star Schema Data Warehouse using Python and SQLAlchemy.
 
 ### Open Source
+- **[farion1231/cc-switch#10517](https://github.com/farion1231/cc-switch/pull/10517)** — Updated OpenAI Responses proxy transformation to promote `gpt-6.3-astra` system prompts from top-level `instructions` into `input[0]` `developer` messages for prefix-cache hits, with unit tests.
 - **[vorssaint/vorssaint-utils#5006](https://github.com/vorssaint/vorssaint-utils/pull/5006)** — Updated Super key handling on macOS to evaluate and merge per-keyboard HID `UserKeyMapping` tables instead of failing on unrelated per-device mappings.
 - **[orval-labs/orval#4744](https://github.com/orval-labs/orval/pull/4744)** — Replaced `O(n²)` enum member deduplication in `orval` core with a `Set`-based `O(n)` lookup while preserving strict-equality edge cases (`NaN`, `-0`/`0`), with unit tests.
 - **[stablyai/orca#65824](https://github.com/stablyai/orca/pull/65824)** — Fixed Unicode NFC/NFD matching in Tasks page search filters across GitHub, Jira, and Linear issue pickers.
