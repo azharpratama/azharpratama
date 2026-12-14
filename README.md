@@ -12,6 +12,7 @@ backend engineering &nbsp;·&nbsp; full stack development &nbsp;·&nbsp; cloud e
 - **[AdventureWorks Data Lakehouse](https://github.com/azharpratama/data-lakehouse-etl)** — Automated ETL pipeline transforming relational OLTP data into a dimensional Star Schema Data Warehouse using Python and SQLAlchemy.
 
 ### Open Source
+- **[stablyai/orca#68319](https://github.com/stablyai/orca/pull/68319)** — Diagnosed duplicate Antigravity edit counts; the maintainer credited the investigation in merged [#68590](https://github.com/stablyai/orca/pull/68590), which fixed counting for saved chats and multiple ACP providers.
 - **[stablyai/orca#67272](https://github.com/stablyai/orca/pull/67272)** — Fixed HTML previews over 512 KiB on mobile by reading the file in chunks, and blocked saving an oversized preview that would otherwise lock out in-flight typed drafts.
 - **[orval-labs/orval#4750](https://github.com/orval-labs/orval/pull/4750)** — Stopped the generated shared runtime from importing `serializeQuery` when an operation configures its own `paramsSerializer` under that name, fixing `TS2300: Duplicate identifier` for the fetch, react-query and swr clients.
 - **[stablyai/orca#67431](https://github.com/stablyai/orca/pull/67431)** — Co-authored: fixed the remaining Russian many-form verb agreement strings in the Workspace Cleanup dialogs, continuing the audit from my [#67424](https://github.com/stablyai/orca/pull/67424) across all five areas of the report.
