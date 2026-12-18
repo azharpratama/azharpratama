@@ -12,6 +12,8 @@ backend engineering &nbsp;·&nbsp; full stack development &nbsp;·&nbsp; cloud e
 - **[AdventureWorks Data Lakehouse](https://github.com/azharpratama/data-lakehouse-etl)** — Automated ETL pipeline transforming relational OLTP data into a dimensional Star Schema Data Warehouse using Python and SQLAlchemy.
 
 ### Open Source
+- **[can1357/oh-my-pi#23308](https://github.com/can1357/oh-my-pi/pull/23308)** — Quarantined xAI-compatible tools whose object-typed root schema still carries an object-branch `anyOf`/`oneOf`, instead of failing the whole turn with HTTP 400.
+- **[can1357/oh-my-pi#23296](https://github.com/can1357/oh-my-pi/pull/23296)** — Extension widgets with invalid content, or a factory that throws, now show a warning instead of crashing the session.
 - **[stablyai/orca#72473](https://github.com/stablyai/orca/pull/72473)** — Named remote workspace windows by repo, workspace, and host label instead of a raw `<repo id>::<path>` key, so Mission Control and window switchers show readable titles.
 - **[stablyai/orca#68319](https://github.com/stablyai/orca/pull/68319)** — Diagnosed duplicate Antigravity edit counts; the maintainer credited the investigation in merged [#68590](https://github.com/stablyai/orca/pull/68590), which fixed counting for saved chats and multiple ACP providers.
 - **[stablyai/orca#67272](https://github.com/stablyai/orca/pull/67272)** — Fixed HTML previews over 512 KiB on mobile by reading the file in chunks, and blocked saving an oversized preview that would otherwise lock out in-flight typed drafts.
