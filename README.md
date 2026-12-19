@@ -12,6 +12,7 @@ backend engineering &nbsp;·&nbsp; full stack development &nbsp;·&nbsp; cloud e
 - **[AdventureWorks Data Lakehouse](https://github.com/azharpratama/data-lakehouse-etl)** — Automated ETL pipeline transforming relational OLTP data into a dimensional Star Schema Data Warehouse using Python and SQLAlchemy.
 
 ### Open Source
+- **[Automattic/harper#5272](https://github.com/Automattic/harper/pull/5272)** — Stopped the ToTooAdjectiveEnd and ToTooAdjectivePunct rules from flagging "to medium" as a typo for "too" in phrases like "increase heat to medium", with a regression test.
 - **[lancedb/lancedb#6210](https://github.com/lancedb/lancedb/pull/6210)** — Registered `CompactionStats`, `RemovalStats` and `OptimizeStats` in LanceDB's native Python module, so importing the classes the stub declares no longer raises `ImportError` at runtime.
 - **[stablyai/orca#72846](https://github.com/stablyai/orca/pull/72846)** — Stopped Orca from deleting a user-created Claude profile `sessions` symlink when opening a pane, so sessions from different profiles keep sharing one registry.
 - **[can1357/oh-my-pi#23308](https://github.com/can1357/oh-my-pi/pull/23308)** — Quarantined xAI-compatible tools whose object-typed root schema still carries an object-branch `anyOf`/`oneOf`, instead of failing the whole turn with HTTP 400.
